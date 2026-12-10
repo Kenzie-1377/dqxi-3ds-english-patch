@@ -1,4 +1,7 @@
-# Version 1.0 status
+> Updated stable release: **1.0.1** adds the Luma boot and quest branch fixes.
+> The separate 3D Info-menu freeze remains under investigation.
+
+# Version 1.0.1 status
 
 The maintainer considers the translation substantially complete. Current work
 focuses on broader community testing and fixes for reported problems.
@@ -8,8 +11,14 @@ progress. This status does not claim that every gameplay path has been tested.
 
 ## Public download
 
-The latest release is **[1.0](https://github.com/Kenzie-1377/dqxi-3ds-english-patch/releases/tag/1.0)**,
-with Windows and Linux builders, matching checksums, and the 1,256-target patch set.
+The latest release is **[1.0.1](https://github.com/Kenzie-1377/dqxi-3ds-english-patch/releases/tag/1.0.1)**,
+with Windows and Linux builders, matching checksums, and 1,257 output files.
+It includes the Luma boot workaround and the 68-archive dialogue branch repair.
+Both engines reconstruct identical outputs; the 47 automated tests pass.
+The separate Info-menu freeze remains unresolved. See [validation](release-validation.md).
+
+The sections below record the original 1.0 translation audit. Its release
+remains available unchanged.
 Version 0.8.10 remains available as a historical release.
 
 ## Version 1.0 build

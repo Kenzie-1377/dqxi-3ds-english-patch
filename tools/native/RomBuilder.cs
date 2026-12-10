@@ -352,7 +352,7 @@ public static class RomBuilder
             if (FileHash(code, cancel) != OriginalCodeSha) throw new InvalidDataException("Original executable is not the supported uncompressed DQXI code.");
             byte[] patched = NativeCodecs.ApplyIps(File.ReadAllBytes(code), File.ReadAllBytes(Path.Combine(mod, "exefs", "code.ips")));
             File.WriteAllBytes(code, patched);
-            byte[] extended = File.ReadAllBytes(Path.Combine(folder, "exheader.bin"));
+            byte[] extended = GameExheader.Merge(File.ReadAllBytes(Path.Combine(folder, "exheader.bin")), File.ReadAllBytes(Path.Combine(mod, "exheader.bin")));
             if (extended.Length < 0x10) throw new InvalidDataException("Truncated game extended header.");
             extended[0x0d] &= 0xfe; File.WriteAllBytes(Path.Combine(folder, "exheader.bin"), extended);
             AliasExeFs(privateExefs, "banner.bin", "banner.bnr", cancel); AliasExeFs(privateExefs, "icon.bin", "icon.icn", cancel);

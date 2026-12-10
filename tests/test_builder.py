@@ -38,7 +38,7 @@ class BuilderTests(unittest.TestCase):
             (source/'sample').write_bytes(original)
             delta = create(original, target)
             (release/'test.dqdelta').write_bytes(delta)
-            manifest = dict(format='dqxi-translation-deltas-v1', title_id='0004000000199200', version='1.0', files=[dict(path='romfs/test.pack', source='sample', kind='delta', payload='test.dqdelta', source_sha256=sha(original), payload_sha256=sha(delta), target_sha256=sha(target), target_size=len(target))])
+            manifest = dict(format='dqxi-translation-deltas-v1', title_id='0004000000199200', version='1.0.1', files=[dict(path='romfs/test.pack', source='sample', kind='delta', payload='test.dqdelta', source_sha256=sha(original), payload_sha256=sha(delta), target_sha256=sha(target), target_size=len(target))])
             (release/'manifest.json').write_text(json.dumps(manifest))
             args = SimpleNamespace(rom=None, extracted=source, release=release, output=root/'output')
             progress = []

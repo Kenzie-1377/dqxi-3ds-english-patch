@@ -17,7 +17,7 @@ def main():
     parser.add_argument('--base', type=Path, required=True, help='Folder containing original romfs/ and exefs/code.bin')
     parser.add_argument('--mod', type=Path, required=True, help='Existing mod folder containing romfs/ and exefs/')
     parser.add_argument('--output', type=Path, required=True)
-    parser.add_argument('--version',default='1.0')
+    parser.add_argument('--version',default='1.0.1')
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=False)
     rows = []
@@ -26,6 +26,8 @@ def main():
     romfs_files = sorted(p for p in (args.mod/'romfs').rglob('*')
                          if p.is_file() and p.suffix.lower() in {'.pack', '.bch', '.bffnt'})
     mod_files = [args.mod/'exefs/code.ips', *romfs_files]
+    if (args.mod/'exheader.bin').is_file():
+        mod_files.append(args.mod/'exheader.bin')
     for mod in mod_files:
         if not mod.is_file():
             continue
@@ -37,7 +39,7 @@ def main():
             kind = 'ips'
             name = 'code.patchdata'
             source_rel = 'exefs/code.bin'
-        elif rel.startswith('romfs/') and mod.suffix.lower() in {'.pack', '.bch', '.bffnt'}:
+        elif rel == 'exheader.bin' or (rel.startswith('romfs/') and mod.suffix.lower() in {'.pack', '.bch', '.bffnt'}):
             source_rel = rel
             source = normalize((args.base/rel).read_bytes())
             if source == target:

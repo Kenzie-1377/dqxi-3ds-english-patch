@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.0.1 — 2026-12-10
+
+- Include the Luma boot workaround automatically in Windows and Linux builds.
+  Reserve the translation's existing code area without changing allocated pages.
+- Restore 2,552 source control labels across 68 archives, fixing dialogue branch
+  selection and quest acceptance/progression blockers. English dialogue is retained.
+- Include the corrected extended header in mod output and rebuilt 3DS/CIA files.
+- Keep the separate Info-menu font diagnostic experimental; issue #7 remains open.
+- Preserve the original 1.0 release and existing save data. Rebuild using your
+  original decrypted game, then install the complete new output.
+
+
 ## Version 1.0 — local release preparation
 
 The translation is considered substantially complete. This release brings the

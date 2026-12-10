@@ -1,7 +1,7 @@
 {
   "format": "dqxi-translation-deltas-v1",
   "title_id": "0004000000199200",
-  "version": "1.0",
+  "version": "1.0.1",
   "status": "Substantially complete English translation; broader community gameplay testing continues. Report major game-breaking issues on GitHub. Standard timing only.",
   "files": [
     {
@@ -50,8 +50,8 @@
       "kind": "delta",
       "payload": "0004.dqdelta",
       "source_sha256": "5cb6dd4bc84159133e22ab1ee1523291f003b7cdfd0d01c451605824e1a80f20",
-      "target_sha256": "67bcb7554a8e27c35b1dbd6c804afb3f3175f4af03f0845a7f3fbfcf39feb344",
-      "payload_sha256": "fe78228599b43320a69ef6916ace03fa47c52925b81d154967d3c03837fb8411",
+      "target_sha256": "751aaeeb3096b1a42cf8e40e845d6069e561f0359631d092c0ca8b5c95486445",
+      "payload_sha256": "f785003b7b90994fe72909fb03f47c292a89ac4e8f2d05fc2b504a6edccedb9a",
       "target_size": 1454896
     },
     {
@@ -60,9 +60,9 @@
       "kind": "delta",
       "payload": "0005.dqdelta",
       "source_sha256": "52218fd1c7580f9aff37433db4223c25d197e16dc7f7dffde6772fc820ecd99f",
-      "target_sha256": "522e98e885cba3cbd175cf61d3f9f47e666fb5ca3429dc2e7621618674e4b40d",
-      "payload_sha256": "d601f16f42d84b9be92e2480528381e3b0fe8146a0fef0a773925750b92068f4",
-      "target_size": 44176
+      "target_sha256": "592f98eb463c4046af8997836868bb4abe92c459dae333ab3ea4f924081da400",
+      "payload_sha256": "cee0218fc90e69db80fddab9861179d41796225d5035ef2d20da53bdcc284758",
+      "target_size": 44236
     },
     {
       "path": "romfs/param/region/r003.pack",
@@ -70,9 +70,9 @@
       "kind": "delta",
       "payload": "0006.dqdelta",
       "source_sha256": "001e604fc3c65349c50ed967b211e6f852b4d7c66b04492ea4d65a714d946bc7",
-      "target_sha256": "0963c9d2510c977c65ab01aae1ebb4f2ebc87826e98861b75d221220a0c966ec",
-      "payload_sha256": "e8efccc75c47126c9808f569865cf23f489661b83937a44e9205bd32f0a93114",
-      "target_size": 36184
+      "target_sha256": "bdb15c6a76708941ee1b4c9ce74ac3e255c1898812d9dc661f9022c7f5537cb4",
+      "payload_sha256": "74c3de75a248958fb6ceb0e30c98eeab4d9f1941af3f13fcfb3cbf62aebbd6b0",
+      "target_size": 36276
     },
     {
       "path": "romfs/param/region/r004.pack",
@@ -80,8 +80,8 @@
       "kind": "delta",
       "payload": "0007.dqdelta",
       "source_sha256": "f57d84208a2b015a0cb720bcdd63f3472056b53b386ab48623891525ce98e1b1",
-      "target_sha256": "8dcbd9aaf64f1eb267753747296bbd2f4196a127355bf170c2579edeca30fc15",
-      "payload_sha256": "3759da809dbdf0399e7313cf419648d519880b51ed9a2520e7380738ff099b2c",
+      "target_sha256": "8785a9a8a77d9132603e45996dbcee457841580c61f1cb3b948eb395aaac25b1",
+      "payload_sha256": "942ec7f1a8fb717a7d5bbe66c09ea449ea259a6a6c30ae1027aa24b75bf0f764",
       "target_size": 44368
     },
     {
@@ -100,8 +100,8 @@
       "kind": "delta",
       "payload": "0009.dqdelta",
       "source_sha256": "92e6beb6070f74eb60048bbde7ccb43b5233efaf7ed7125e46cb72f3478952d8",
-      "target_sha256": "d59d304958b4a5b71531fc47fa4e68e64f5b39e6043306a31fd18dc09227f4bc",
-      "payload_sha256": "ba2c18c8a87b21aedfe0abbe2f668ebf1f54738573abab8fbfd57cd991b0cfd4",
+      "target_sha256": "4d8aeffa491521be42529f90c8b318b5fd49e525858aa84fccc04d5bd4468e1d",
+      "payload_sha256": "cc68209e0d182e733af1dffdaf25b6de7fe011f1526ee5de71a92db0ba4cd509",
       "target_size": 1360688
     },
     {
@@ -110,8 +110,8 @@
       "kind": "delta",
       "payload": "0010.dqdelta",
       "source_sha256": "c5106789a7e3f98753c7a47823a6cef3ff2e635976132934403dac5b05e77fd1",
-      "target_sha256": "4f8e642a89152bd17f27f6fefcb514779712badba051fbfb2efb8a4f00d69701",
-      "payload_sha256": "4edec06bc464e49b10e51d233df2c0958d4752c29f8acbe3b60ca4e7a240d107",
+      "target_sha256": "69c3600ef21a89fecc01d5e51d5a9d7923e3adbfd1ae27f2beb8792983bb15f8",
+      "payload_sha256": "a8507ad6aed916197c8898732cda93230427ce5b0d12b7edf7043fbdc1488827",
       "target_size": 746440
     },
     {
@@ -120,8 +120,8 @@
       "kind": "delta",
       "payload": "0011.dqdelta",
       "source_sha256": "c5fa68ca43aeb0850ad8083e8b848fdfc594fdb636f42aacde14a6a8f5cb2f5c",
-      "target_sha256": "148ba90f2e14a6b800835ecdcba5c47c7d221b3d8c65c1b7ebad8756a81a3ca5",
-      "payload_sha256": "9510da8af1f6463ed4e280cd86077396980aba9a8e01450a2279f1b01a013f99",
+      "target_sha256": "fdea4f03b716fde3bb149ef758137f7617ca6bc620af2e66e85cbaa4f3f40127",
+      "payload_sha256": "8db0c74420eab103067ac9a0ba7690ae5fe9864d27f4b68b7ea729cf19f66eaf",
       "target_size": 539456
     },
     {
@@ -130,8 +130,8 @@
       "kind": "delta",
       "payload": "0012.dqdelta",
       "source_sha256": "62e2f599ea5fadc80608dba0d8358e7c2b4c51b5dd0eb9706f04cb7b48de643e",
-      "target_sha256": "263d3efb778a9acb31c930f7ecc4faf48f8f8b612f4239f9caf50672642bd023",
-      "payload_sha256": "a999253644f719048f86a4eef36a18df8d93e4c32ddf92b6681e245f366ca738",
+      "target_sha256": "19ea1ef512f9edaf82108fe2e525c2d6d84ee9f3175cf54bcdfca5a1bd275f8f",
+      "payload_sha256": "d2117475c094c447df2bd12ce9ae5c683de0501cf85ea12394918308ce3f0dd5",
       "target_size": 185464
     },
     {
@@ -140,8 +140,8 @@
       "kind": "delta",
       "payload": "0013.dqdelta",
       "source_sha256": "ab663269e26072e04c979b5ab3479b7072750b81d9df6acb002b0c2264e36a05",
-      "target_sha256": "992a602f881b5114f6c990e3ad6ad4952cc50bfb21da5ca66d886c509bc47302",
-      "payload_sha256": "491c59da5a9b1f1432ca567bbf8b1db5ea4dadf4909fe8e59e919841ddfc5fae",
+      "target_sha256": "3a5ded74ff8f16349fc23afb41a4d2bab5116af4672818661a7f91d16bea6dd9",
+      "payload_sha256": "316e2cf5dbe11c92f764e19567e47b0486fe78b47840f685f342c07b5c26fb8d",
       "target_size": 830512
     },
     {
@@ -150,8 +150,8 @@
       "kind": "delta",
       "payload": "0014.dqdelta",
       "source_sha256": "d3494abfb24e1f3d7f5d2273a7966577b5dcfbc7bafba015504c66999e993d13",
-      "target_sha256": "02c6b4bad314e86ab91948466c772538dd229cbb59bc485dfec2f3f56639a3a9",
-      "payload_sha256": "416eb630219a28b2dc18d82483737b9ea202732eb64db6d56e82cded588301a6",
+      "target_sha256": "f7d794357c91b925c9f2e8f18fe026dbf576d5a93ce1bd68bab6f5c31b9835f3",
+      "payload_sha256": "0832c1cffe30b42eff4755ad0ceee8126f2869ee6f66bf0a970c41a695b1e1a1",
       "target_size": 893292
     },
     {
@@ -160,8 +160,8 @@
       "kind": "delta",
       "payload": "0015.dqdelta",
       "source_sha256": "3904c89d464f4d41663b570c3c2515c5169a13a788c235d4b88834ff42983c82",
-      "target_sha256": "ee61ca57689c17a07e04a9cf69043ea13db7918af81a18f7e4141763e73a8e2e",
-      "payload_sha256": "e45f5602d583bb3ea075467f24cc2e75a7e469767b871af27a5d1eb6c054c939",
+      "target_sha256": "983be02a88d53a45d452bcd4c79c4e1db41fe53c6c06b7cb231470ef8c20b8fb",
+      "payload_sha256": "620ee12cf3d0ef389af91395ba1ff130c93f06a56af2730b12225e1b24c582e1",
       "target_size": 1345972
     },
     {
@@ -170,8 +170,8 @@
       "kind": "delta",
       "payload": "0016.dqdelta",
       "source_sha256": "962e8a22ffefb3c52f1ca6a3224061e63e7e809b55dddd76d6b9b0b3516b9cb5",
-      "target_sha256": "b882c3dc032e3d871ad677f40bd3652592689a4021bc05b2094caf1d81ac6d52",
-      "payload_sha256": "ee6e02ad5ca0bec88e0841f1067495b7496b5aa8d2a65d8a09b68cee553b58b9",
+      "target_sha256": "3508469db69d7df52e097b7bbdf23c83e5d75517e6b1e43cb33395e1b0468eb1",
+      "payload_sha256": "64fb854475f6c8a436936f59d2f609c90f392683e1dbb7b1a932611f94e79825",
       "target_size": 188044
     },
     {
@@ -180,8 +180,8 @@
       "kind": "delta",
       "payload": "0017.dqdelta",
       "source_sha256": "0410b1f0a096e37511869e07288d911aaca020e115b06dba83565358904bf4f7",
-      "target_sha256": "6f73e62eb387e1fbc6f4c2c0dc45595421ec9b69e048d5c876b0fa7a411e2ec4",
-      "payload_sha256": "486ad6e2b9ffff6ac5091eb86eef31506dae14f7d395b2839763cbf5f7302725",
+      "target_sha256": "fe7acded171b817910aa5150cced8baa602ca4ae9b30d53ea0ba6b8c81788aac",
+      "payload_sha256": "e8a96b8a85fec8db1ef48e4fa1faac3941b54cbc96cb4c379d610aa486828963",
       "target_size": 45444
     },
     {
@@ -190,8 +190,8 @@
       "kind": "delta",
       "payload": "0018.dqdelta",
       "source_sha256": "5bc3166227830d2611f667854875f29dcf9dab14813bf0254fafd4ffb26963d9",
-      "target_sha256": "f1a48d1aab2de6ac4214ad2af680b3e23c60a35a8c9cdc9b1c40288731f7dadf",
-      "payload_sha256": "b6b8c0f0751a8d25465a9c8fbf89b33c963ec279cccd075ec9e4ef8ea2cb6143",
+      "target_sha256": "2c237b43ae8b458047e2291b5d7664aad92292c7eabf7a0bed5b88a7c1a023ea",
+      "payload_sha256": "4330658e2282a4c8c272bfb5def30713e7cfca2f4982f0c9e55589ecbf46ea02",
       "target_size": 644420
     },
     {
@@ -200,8 +200,8 @@
       "kind": "delta",
       "payload": "0019.dqdelta",
       "source_sha256": "c408e74b8fb1cd783247a321490bf55dcdb0c9f8db09101b9b664da9409dc944",
-      "target_sha256": "eec2ce47b65073a35651c3d3ed25718618116c0e5a53b7f75a7926f085ade572",
-      "payload_sha256": "624bf00b34d35c5d96d04435a32ace2a9e878791b37b4f6ed404699b8576865e",
+      "target_sha256": "123b7219ac7629559ce44ebd0e7305db095c2795fe262507570cebc3d6316138",
+      "payload_sha256": "04828c01397b935ebb002a567d5b2b8930b353171ffd0d8fc1b725f03be3f26a",
       "target_size": 1033392
     },
     {
@@ -210,8 +210,8 @@
       "kind": "delta",
       "payload": "0020.dqdelta",
       "source_sha256": "78d135f5c529ca302019a2fecef4f07cfb7db50b5af153101b690dfccd4702bb",
-      "target_sha256": "fc61e5439b580e222ce3c447cff67dea4e44fa9d9ec7011713b98a2da3d4e5a0",
-      "payload_sha256": "60e0324848950bc4ee25ca79f2dcc7c7c1998e63ae0ebfe409dddfa71f8c1518",
+      "target_sha256": "9a7f116063dede6b1b4932c5caa95c73dc23f996a50072e3c9c78301aa27b4ca",
+      "payload_sha256": "9aaaf5b288a3ac90346f2e74d4ae1802c9f6cc7f055829a57678d577a5f5282b",
       "target_size": 711656
     },
     {
@@ -220,8 +220,8 @@
       "kind": "delta",
       "payload": "0021.dqdelta",
       "source_sha256": "f73121b20bdbd7b729402dd84173b45f12b80b7efbdfc3a7fd8fc7ebfe13c518",
-      "target_sha256": "acbc1ca67c2e8c8b460495dff9083b2de6e004062f60e1ab22fa78d7a2691353",
-      "payload_sha256": "5241428ec136a4579c08ff150a31cdef55001419f7337d4791ad89b870672372",
+      "target_sha256": "d7ddfcc5f213993cb130cdfbb7d3fc2eec307b1edc2f9f285b0f992864871653",
+      "payload_sha256": "584ff90254ff507846f005ca17009287040448f42a62f3ee6011f483af62fc4d",
       "target_size": 445092
     },
     {
@@ -230,8 +230,8 @@
       "kind": "delta",
       "payload": "0022.dqdelta",
       "source_sha256": "abe28c8bddc9a342fb8bc47095e8a19134bb29f4b86bb2bb73590113a6c59b25",
-      "target_sha256": "20872639de146f7ced09ab25086543a6eed2c2e4b546025e683e86ff96359508",
-      "payload_sha256": "9e054f7d79f17cdd83ca5d5d35db19d85136383f496621a2286be425f40ff882",
+      "target_sha256": "aea90210100db708b22069f321b6ddd074396e5c101f35988939b0df0a012b3c",
+      "payload_sha256": "00f2bf61a360b0f2d3098cb5351e2a068590cd0eccaea6f41437eee942648857",
       "target_size": 536612
     },
     {
@@ -240,8 +240,8 @@
       "kind": "delta",
       "payload": "0023.dqdelta",
       "source_sha256": "ff30cd78adfd816af7716de2c59718fedcd0e175a3afd7952140833de0c9dd1a",
-      "target_sha256": "f0d4b008ddec0ae184db46dd355f0d7e95cefe0accc6ba8693de60887212c641",
-      "payload_sha256": "1cfe96153472ba2b8c0a3e0caa56c7527bdf524d9d26cd08019e5796d0c59462",
+      "target_sha256": "27fa96e6ccfbd3edc3024619dba9e6b48eaafbbdeefb0c1bd395df792d9c9070",
+      "payload_sha256": "c3e69fef6cb497bbe4ce59fd2503e4c2659863328a730be66af514be0b659e35",
       "target_size": 539568
     },
     {
@@ -250,8 +250,8 @@
       "kind": "delta",
       "payload": "0024.dqdelta",
       "source_sha256": "01c5ad77b860f2f0314e74daf5c0532b01c048fed1cf06e7b682b4b8f2bbe511",
-      "target_sha256": "15a970d74635d690ed0d59973984d8848630fe037af2b59b472a50f6be99ed5e",
-      "payload_sha256": "ea608ac5eef79c29df3a87f5fe943f4fe6085bcf7fd4e30da45c69f93031a0b3",
+      "target_sha256": "4046facc77f1f4f60e1ac522bdc9ebeb43ba48c034b7af7b59cc57d8f0c206ab",
+      "payload_sha256": "0085538be3c709f02076dc208c31d27f7a5d956f14a2bf3f11c578be7c39c0d6",
       "target_size": 1072952
     },
     {
@@ -260,8 +260,8 @@
       "kind": "delta",
       "payload": "0025.dqdelta",
       "source_sha256": "420f8c290dba7cd0067c76e768e03c012e45ad4081ce46b90746a6cda365d8e2",
-      "target_sha256": "ec348e879b043e1c3a2fbdd8169dd1348f9667bccbc30c00db7c1d846397ec2e",
-      "payload_sha256": "45ff4d6e301561a2ab7dfd9134f1ddd86faf3bc69e499b4b3852ac989699140e",
+      "target_sha256": "3f32f39979294b962743e69483dc1ed13ca65c85f0471252788d1e394b36e1fe",
+      "payload_sha256": "d9fca6ad5ad1ba363a9ade87b85679701f01ec52f65d0a49d3119592be6d734b",
       "target_size": 1386328
     },
     {
@@ -270,8 +270,8 @@
       "kind": "delta",
       "payload": "0026.dqdelta",
       "source_sha256": "d1abd724308792c30d532eec18a3b3b36ce0703bbc4e0716553995087649c004",
-      "target_sha256": "5de253c82ec69fb1b7b398db372dd2e4f13288646216cb0d2d5cee5eeaf34835",
-      "payload_sha256": "56db1d683219517f5b5ee35c63bcb18ccf1b102d7b2281a10583706b6f7f4abf",
+      "target_sha256": "645d8fb2f79f085fecdc39e9ea1510bf04670f936eab1a7826667ddfde2cd673",
+      "payload_sha256": "83111aac4d54f73080c74a0696100869ce93300288923def80d79acb9a51dcb2",
       "target_size": 150428
     },
     {
@@ -280,9 +280,9 @@
       "kind": "delta",
       "payload": "0027.dqdelta",
       "source_sha256": "e48f65514150fd4aad8ee04ecd3591f37443a402bbfc190fcb1657c53494c9c5",
-      "target_sha256": "8fc538a0744c94b80389b9bb9251644747677854505998a673c87f73c56d4489",
-      "payload_sha256": "4d128847cb2f358a4f44bb41d92b159d7202706b93a7a87b614c193876398397",
-      "target_size": 842224
+      "target_sha256": "ba9d15e0581c802c2f252350928eb1ba5c9175ba1dc68abc5b0a58194adf6678",
+      "payload_sha256": "fe6c2d0c9478336d6e23aa827696ada763be7aa264d8e95c7a7176ee3bcb611d",
+      "target_size": 842380
     },
     {
       "path": "romfs/param/region/r025.pack",
@@ -290,8 +290,8 @@
       "kind": "delta",
       "payload": "0028.dqdelta",
       "source_sha256": "75f2b1fc56f5ba40441f0a7505b826036ea3cb84b85ebb5c9bb0851cc3ca7abe",
-      "target_sha256": "046514edfa4c8624b6059c8ec890966fa1c31a36f3a3292a55c3b8ef4b71ab34",
-      "payload_sha256": "23ebcc2913950d67050ae7b95dcc7dcaed3a07e3546b7453ab905cdf10553931",
+      "target_sha256": "d0c6937f9f1859fed9e98277d43d805ca9969fc90ac30bb848544e032f482f2c",
+      "payload_sha256": "178f77f8807d5ab90f71d08523bb05adde676f7b7034e327ab4907d6e165a826",
       "target_size": 538560
     },
     {
@@ -300,8 +300,8 @@
       "kind": "delta",
       "payload": "0029.dqdelta",
       "source_sha256": "5adb6dadde109cd811210eb4880f71958a53390e68d229f1a814d47bc7a26b8d",
-      "target_sha256": "ba2f9a2e6b38378972363ce3d8f7c469ccf1f2839b9a4a10a5a6d57f4478f7fa",
-      "payload_sha256": "6f2f33dd19360ab0760bfceb5db80b2b5e80e8da169456064400d02c17c11916",
+      "target_sha256": "fce091aa8f213d80589b5fbace4c87b591f8b573023c14f34a369a6554a68943",
+      "payload_sha256": "82e030746de646cab3900074f23cc6d158f6f03439d99694d598d1955bc27994",
       "target_size": 396704
     },
     {
@@ -5110,9 +5110,9 @@
       "kind": "delta",
       "payload": "0510.dqdelta",
       "source_sha256": "9eec87c284d226148b64aeaff5abac3e71779cc67a5d7970da2dc609550b9399",
-      "target_sha256": "6c6d41394f7cba75584a575d2f623590121415454dec4d9e6ef2d78edde6c3e9",
-      "payload_sha256": "bece96abc0ab98821311099f4d9880326ebc018d89e2f4e7d709b6e2186a4142",
-      "target_size": 53712
+      "target_sha256": "a433eb9d2f8f2eb912a3d7c9a197a26dc26880ad3a9d2a7843f5a7791225d290",
+      "payload_sha256": "f4444613637c53960ecbcb97fbc876bb44aedc1800a24f08935607753ea90b5f",
+      "target_size": 53772
     },
     {
       "path": "romfs/script/a_020.pack",
@@ -5120,9 +5120,9 @@
       "kind": "delta",
       "payload": "0511.dqdelta",
       "source_sha256": "77e53c6f75aa452598a900f7c49e5384f8c52af587f8e4ce729a30df6f4bf0a0",
-      "target_sha256": "4d92ba5b519cc595b9dce8999acd60e0f2668cddfd208b3e62c7209562614510",
-      "payload_sha256": "49562d7efe7c1ebe14da822f2faf426ebd64ec2b22a41ef10eb98e5345d00aa4",
-      "target_size": 30272
+      "target_sha256": "21b9e50c81f930e429e20b665ed5e705947f10c737fcd68707b045233aa43e51",
+      "payload_sha256": "9cbef9e53aeaa2cf8ccabfab45765cfdba395e29dc9b30095da3f253583aee34",
+      "target_size": 30332
     },
     {
       "path": "romfs/script/a_030.pack",
@@ -5130,9 +5130,9 @@
       "kind": "delta",
       "payload": "0512.dqdelta",
       "source_sha256": "d44ea723af670185a946a90cee202bbd1ea9e0fdcd226dde3d87698e4f3b6569",
-      "target_sha256": "325eb5dce6980e8b4c44bbb8eeb996de148742c9dec1f9a6736b083e4e4141fd",
-      "payload_sha256": "d14e420d4f8e36ff4b19411d8e4dd772a9421976485e167acc0c8aa0d0bb525c",
-      "target_size": 31712
+      "target_sha256": "c65255723b5e726037cc78a8d82c442706cdb3c0d18b203a67cd977d0d58b0e4",
+      "payload_sha256": "e41e05c003b239141aa14aea84e649433f13cb90f860022c2a39d6699ea07de9",
+      "target_size": 31780
     },
     {
       "path": "romfs/script/a_050.pack",
@@ -5140,8 +5140,8 @@
       "kind": "delta",
       "payload": "0513.dqdelta",
       "source_sha256": "7aeac82b8b42626312ed6ab42305e9ee798b657baad9157a560ed0148a1e2e65",
-      "target_sha256": "36921111ec5e876a6224e69efc5487cadd4baa3805ad207d3c28243379223376",
-      "payload_sha256": "d22c1e232c37de93cd764ea661f07ca0f29ce15693ffa0f76b64119bfa3613c9",
+      "target_sha256": "82b1fc405482bb11b1de148e5ece5fcfaa86ca15c82efa75042fb1e05fcf1b35",
+      "payload_sha256": "2205d3ff632b301067caf60ce1bb04a2be431464e550c585573e459406e1c2b1",
       "target_size": 37624
     },
     {
@@ -5150,8 +5150,8 @@
       "kind": "delta",
       "payload": "0514.dqdelta",
       "source_sha256": "1a92d273ab0551149f8ed8777805c4a71ca47749ae7580d949417433ba3934da",
-      "target_sha256": "e35607c2df3347c9cf7bb233496dfce35f9c87e052133200121d7998bcf74e4e",
-      "payload_sha256": "ceedb91bf78ed7790b1e4d1b5ff66d451b89ae8285d6987e50293500d5f17c42",
+      "target_sha256": "78aabdb6bee6703696f2adb463227213d1bc67e5f66c10bcdf5e9d1cedef8da2",
+      "payload_sha256": "c4ee75126a8bf10fcf12a4c512848f2543539251a3ac97f072938f3a7dc6f90c",
       "target_size": 105924
     },
     {
@@ -5160,8 +5160,8 @@
       "kind": "delta",
       "payload": "0515.dqdelta",
       "source_sha256": "243bdb60286042d081371376890fc7299bf37a6cfae9e73bd8517aa5781df7f2",
-      "target_sha256": "1d49f85f487749ecf40a42d227cd78c752be3cccdd9747be2c2ac0100a07cc0a",
-      "payload_sha256": "eddc01b7be71cec2caf58169e57bf8e3b556cd123fa5562bac96e9f0ee94b2d3",
+      "target_sha256": "ad0d40d9d639a5383ff80d2b0a4e105a92fc775b8e9a5f0bbe2aafd1c977481e",
+      "payload_sha256": "737f55d0233b045924a4d073048b9b239293708df6cbfab29e9bef134c2170b0",
       "target_size": 110440
     },
     {
@@ -5170,9 +5170,9 @@
       "kind": "delta",
       "payload": "0516.dqdelta",
       "source_sha256": "11882ce2ab748d193278d92d0aea6ed63dc01870da1be3d1a11d2277ff97cb03",
-      "target_sha256": "5045b5aa420846b2fca4b0b5be72f3a0885530d9d07df6f028ff49f796f54933",
-      "payload_sha256": "eab40043deb212279fe9d55fcb3b32a51c4b8c3f7f1f109cdf2636d8cedca5aa",
-      "target_size": 70288
+      "target_sha256": "a93339fadc45da15d11ea985cfb17befb382a166a5225ded16c9d1894a1f6f50",
+      "payload_sha256": "b3ad547a163142ba521702771533994c24b8c60c11a1eb01ca9573235725d57d",
+      "target_size": 71192
     },
     {
       "path": "romfs/script/a_100.pack",
@@ -5180,8 +5180,8 @@
       "kind": "delta",
       "payload": "0517.dqdelta",
       "source_sha256": "57724b94eb64789086364ec9fc9913fbcfb2c5a55d1523c5c4c3b80217a5b98e",
-      "target_sha256": "7906c2d0fa1ec411165f410e38f192734f847b1473944bdf772cf3481317e688",
-      "payload_sha256": "5d77651cc019d3bf38ea4a7c3684cd6c65b47ec7b87cf5917e48ff137dfa0a00",
+      "target_sha256": "6b446be7536466135df70058861ae1b2f627101ef24982b90401d089bcdfbe5e",
+      "payload_sha256": "4406a7ddc7504d5098872a2a773561968a80ae80c5904bc1a1d035d9a624036b",
       "target_size": 73752
     },
     {
@@ -5190,9 +5190,9 @@
       "kind": "delta",
       "payload": "0518.dqdelta",
       "source_sha256": "64ee876fba269067c28ebfd08c179cb5818d2a669e534696b39667181e1f7a3c",
-      "target_sha256": "9eab9675d9cb62d0b6b130576b7c5f8059a6526ce6e47f574cc30acac96c624a",
-      "payload_sha256": "dedef91934636a19186cfa89e8c67e2be3b3d50d2697d414e5e988529dda49fa",
-      "target_size": 35964
+      "target_sha256": "cdc1af04cb5ca4e19a69b2a6d0abd01b4e4badcae0caf1f2c771c8f618777335",
+      "payload_sha256": "8b140d6b1871a1f09f69a253bf68924e9433c05f63e2f096267902e65070e833",
+      "target_size": 36108
     },
     {
       "path": "romfs/script/a_130.pack",
@@ -5200,8 +5200,8 @@
       "kind": "delta",
       "payload": "0519.dqdelta",
       "source_sha256": "421be99eb6c03845c172d7aa0957839f6c7d78ba7ffce6a4707ef5a5fe167c02",
-      "target_sha256": "e47565eb7a401ccc40fe6d6dcc263efbb3719f4b6e38ea1594e8d7c61ebe976a",
-      "payload_sha256": "2c01854b1a536048eebbcc7a1cdfc760cc6ce522ac651f02aec0dfc928316b69",
+      "target_sha256": "11152ba7521ab080007d216882c72eb029f406bbeb39cbd14b0be1a5b1262fae",
+      "payload_sha256": "22993561dcd41405e3e026b0245cbfb80b7718f66429a5dc2b909d4883174d93",
       "target_size": 45928
     },
     {
@@ -5210,8 +5210,8 @@
       "kind": "delta",
       "payload": "0520.dqdelta",
       "source_sha256": "374cb19c2d6965171dd48b4b42ba52ed0df06a7706b9316b481f61ca8f6057aa",
-      "target_sha256": "49787623e77f4fc92b0a13cc146ed3b6457d6263a22b9fae992f5e17e3fa586c",
-      "payload_sha256": "7879086755aa23c336c8cd12c4d5d84eac7062fba2b47faa407a0f201e2f2353",
+      "target_sha256": "0483678eefc8ad0bed641b926c80daaf3431eb8f7a89561ac7908873e9378fc9",
+      "payload_sha256": "5058e86d31cd1d5a5032e37b3da173fa1f11772a3bb431b6ec4f351630a8df61",
       "target_size": 55456
     },
     {
@@ -5220,8 +5220,8 @@
       "kind": "delta",
       "payload": "0521.dqdelta",
       "source_sha256": "6f406ca6ab63abd2b8df62221b7cdcddaabf2ef0b168c5f8d43d597ebb7186f3",
-      "target_sha256": "61ff0558645d775200776fd41c3822970b325c5adf1589bc5c680348864dee7a",
-      "payload_sha256": "734e66b9de0cbd3c0416434a69f62bdc82adba2fc45d61ce7b078a0217fa8e71",
+      "target_sha256": "1fa0a7efbe76a8f738fa3f844a5fd26d786136f3ec8e04d6e93dae2fa75562f5",
+      "payload_sha256": "6318345610e186d97c8df193346d7fb5beb3e6a041c9f0e7d680b4af824ee9a4",
       "target_size": 284632
     },
     {
@@ -5230,8 +5230,8 @@
       "kind": "delta",
       "payload": "0522.dqdelta",
       "source_sha256": "83dd30a6275064f86b226177552ac882bbbf2fb2e4fb79a38731bb3fd94289d8",
-      "target_sha256": "f6dd681effcd0e655755ae862539ef4481ddf9be942efe075b543f6dd8ce5dc9",
-      "payload_sha256": "31694a674757caef42931bf02e54a4d6aada020f7125b40deae1aa3e09ae5813",
+      "target_sha256": "9f458ea1ed8cad3f06f60eb5445db93b227bbb775ee3ab0bbdaf328594995099",
+      "payload_sha256": "cc7aaad79352b45fa1f600653fcb25fa6029342bb2242d87285d449d83a6491d",
       "target_size": 60792
     },
     {
@@ -5240,8 +5240,8 @@
       "kind": "delta",
       "payload": "0523.dqdelta",
       "source_sha256": "91c0c5ac036a8a139391d9d47d744d362e2601534fbbd58321e27f12a86f823a",
-      "target_sha256": "40428b2aaca851da6faf9d6f7b541c94fe10478dc059350068925929b4e2b1a8",
-      "payload_sha256": "0246742f7d34e1cc5b8e8aa8b3de3172a8a741461531d74668fed14904c3c36d",
+      "target_sha256": "e41b581e889580c4bf1df9ea196b0a0af777d2d4470f639ec69bc3d41ac2ea98",
+      "payload_sha256": "78712bff8d7566a33409f3d5204af2361fc3a3eb680f9c79e3c1b1a71adf1456",
       "target_size": 25804
     },
     {
@@ -5250,8 +5250,8 @@
       "kind": "delta",
       "payload": "0524.dqdelta",
       "source_sha256": "ed8a4e0289f15975808a0b8c4c7ec1edd923d1f99165645af3eca6ff09bfdaf0",
-      "target_sha256": "fd8f87bc0d3ad46b211ea5e77a8f28fa490df7198e29190ff95ab88f7ed823a6",
-      "payload_sha256": "3c11e8790d1af7d0c457e9f2422363403aa12042c301ef2ca879ca0b00709339",
+      "target_sha256": "5d461ce1b4eb2c99e6ec3e211022194cc9256284807426746f9075ec0b5d4957",
+      "payload_sha256": "67b099ecfb69db98be694533b9de7a9ab356934315705cb6edaceb53af2fd040",
       "target_size": 17744
     },
     {
@@ -5260,9 +5260,9 @@
       "kind": "delta",
       "payload": "0525.dqdelta",
       "source_sha256": "a3524969fbc367cdc5c762afea9adabb8e322d21490fc41e895ec00e5fdb728a",
-      "target_sha256": "38608fda124a39cf66dd20b05f0ef8d1a87dc7b63b690d26f0b373e3634dd497",
-      "payload_sha256": "0445c962cca0aead4ec403c12ce308cbf0ed2615015aa692e6d906f349f84581",
-      "target_size": 96308
+      "target_sha256": "6ea610ab62a957ac22eeddaab6e5f9b3dc5983b1b4f790813edbbbee87376a8b",
+      "payload_sha256": "8cc34cb9ecde084df7706d54d1981ab0eb6655e27ac460746108d28e3b9be0a1",
+      "target_size": 96504
     },
     {
       "path": "romfs/script/b012c.pack",
@@ -5270,9 +5270,9 @@
       "kind": "delta",
       "payload": "0526.dqdelta",
       "source_sha256": "1c98e41431a15ee57d74713e887de462a76f1eaa1de1a07e0ad9e87a9fcf9329",
-      "target_sha256": "e0049f0ba2e6baaf29c9d1bd3b7000699d01ebf89ff8a111be6cf3bd2935853a",
-      "payload_sha256": "38ed62e93c6382598a579e3d56ba663bfe0f87443b4fc76231682aed17d16d85",
-      "target_size": 56744
+      "target_sha256": "7b6141015e742aaa46d263f2b8354be2526f7933a82b8a72f3c4197ff7909f11",
+      "payload_sha256": "29102f69a5f68a23291dae9f1955c640a009cc933617a1fcbd6f50c4706bdf55",
+      "target_size": 56836
     },
     {
       "path": "romfs/script/b014.pack",
@@ -5290,9 +5290,9 @@
       "kind": "delta",
       "payload": "0528.dqdelta",
       "source_sha256": "dafd31d98d5ed7e5f575d18538a3ad29dbca35a210e4010152765692d4426ada",
-      "target_sha256": "b870bfa008c93821c61c1d025456de4391e8153875d9d34365a8576c769ec7af",
-      "payload_sha256": "05753b12c0d561328325f340fb9e0ad7069ef1068f001a9eccc94aec86554f36",
-      "target_size": 7804
+      "target_sha256": "790f9346969ce418edc3b79558fada9e8294b09bd05483a2a548019ea57e6a3d",
+      "payload_sha256": "6ab2e3963947a8d000bc4101240efb93b03448f872db9133f19d2163ba0c5adb",
+      "target_size": 7864
     },
     {
       "path": "romfs/script/b015c.pack",
@@ -5300,8 +5300,8 @@
       "kind": "delta",
       "payload": "0529.dqdelta",
       "source_sha256": "d72286301cb78f2734a9fd09bd32b6c340ace840fc0dc4e808a0156fa08359ad",
-      "target_sha256": "1853c96c9ccf68c3b57c4b2466ac19e7e85a7ef836bd70ba0668e2bea24cf5cb",
-      "payload_sha256": "a4444fb88aab397ed82b8b91186d31bde0bec3f2c40e843ccae92b914a41986e",
+      "target_sha256": "f95f84d0f778b5865a9d53eff1438cd7d3f68065bc9a5c116cb8724bb5dc8111",
+      "payload_sha256": "98de91e80665210f6ca8f444e6d6fbfa54b97513e36575be24086c2318d7b203",
       "target_size": 26672
     },
     {
@@ -5320,8 +5320,8 @@
       "kind": "delta",
       "payload": "0531.dqdelta",
       "source_sha256": "28c5f97ccdd29db92a512d9155f907302c828cfb10fe42a01d3dbd228032846d",
-      "target_sha256": "c9e469b1c44467e687dcff5a9a7f630b3ff2d193751cfa0ff0570e23ed91f55d",
-      "payload_sha256": "67e67553bc92cbba575a149a0485398a05263e523d052e22106bee918997f2ee",
+      "target_sha256": "20c88dbf1b709d4aa1bcee03f58749916e55006307b28c3f4a695f6370f34d7d",
+      "payload_sha256": "22a56e6c1eedc2f43ad2a860e6a629632ca122224ea51b5ec9edf576fdb3cd69",
       "target_size": 14892
     },
     {
@@ -5330,8 +5330,8 @@
       "kind": "delta",
       "payload": "0532.dqdelta",
       "source_sha256": "0921a5e90654f21395c1b312ef5c09e260f4f3351acbb23be9c4962c97c7acd0",
-      "target_sha256": "3b8f998e5ed652bc65e4c97f2512ed7da086a983dd7219b713128642f9def820",
-      "payload_sha256": "2b7e84e61355dbb09490f010b825282af83954352be8cbe968f42657f51757f2",
+      "target_sha256": "fed9d1b8174ec2c818fa5e99b15e5d2b6a917b0aaa5359f3831f72ce16c88604",
+      "payload_sha256": "0904a6c2fdedc4db974a49f44849f4e2631d9eccb20e5afe429471226c456161",
       "target_size": 44904
     },
     {
@@ -5350,9 +5350,9 @@
       "kind": "delta",
       "payload": "0534.dqdelta",
       "source_sha256": "d66c5f7b38dd467a8e71648638d3818920a94dc88d9407f0f90c18078d4c1453",
-      "target_sha256": "c03f94834ba266684155cfb0c0e1a319fa2d82f390d47a0da6d0aacae8d30039",
-      "payload_sha256": "c7caf8b8734da3bfbb68a5d57d65c7486c8e96a4c332801c31e1bbe4572abc35",
-      "target_size": 27060
+      "target_sha256": "655cea076d68aa7d3d2bf564da4be50b1bf585debaaf1e099fad6da8335ad9b4",
+      "payload_sha256": "a79d25f933000e2f97984a6a92ad9ea05dfa516bcb4a9b41869b7078e5408614",
+      "target_size": 27188
     },
     {
       "path": "romfs/script/b022c.pack",
@@ -5370,8 +5370,8 @@
       "kind": "delta",
       "payload": "0536.dqdelta",
       "source_sha256": "3107bc33428273ce192a0ca51498636baeefac584dde3aa654ec569d8c278f45",
-      "target_sha256": "d24a82d956db1464720d6dd6dabafc4988b7f0d7b6a4c7596b3cb5aac31d8503",
-      "payload_sha256": "690ddde5fc2ac3d9321e0f4820c00b5c2f5891f99e6e58ca5e972e552eb2b08a",
+      "target_sha256": "5a5041d863a66c23cd5190a2f838c5ba316ae2f3a0dabddbf10c2132282df3a2",
+      "payload_sha256": "6344ea47d47d6636386060be79b8821e216e8a2697ec21fa0c2776dccc319ea1",
       "target_size": 39580
     },
     {
@@ -5380,9 +5380,9 @@
       "kind": "delta",
       "payload": "0537.dqdelta",
       "source_sha256": "f761c6e5909b2ddfcd1c5a685482f1293380299068c02f358952ae9b77fa50c4",
-      "target_sha256": "c89d031a63834768bfc088adfa3f89d5df94097b9d46f11b599bdf91849ecc3a",
-      "payload_sha256": "b3a18f1aa50a1b9e74a4d6af44333915b8df3b3b2fc29eeda7701f6dd65db3c1",
-      "target_size": 91096
+      "target_sha256": "72a3e3d006fb57217bfabaa493114b4cdb9840d7de6b8421ef24e42dc1d7b06b",
+      "payload_sha256": "0c25860ba270ee96e7767ea60523e6a1344620dc0232bf435e80e5fa74244520",
+      "target_size": 91128
     },
     {
       "path": "romfs/script/b_030.pack",
@@ -5390,8 +5390,8 @@
       "kind": "delta",
       "payload": "0538.dqdelta",
       "source_sha256": "763d00da80c88f109c1525057367329f842a9c024e55a55c35ceef4521cddb68",
-      "target_sha256": "cf9e8dbd008a850360610256adf178c617e72072246f818dc40d2b89ead8cf2e",
-      "payload_sha256": "beaafba0b86e40e1a614be0016f0861220b998dc37d656a0cf4cd2ec1b38ad25",
+      "target_sha256": "fda9ac86b48a5d012e729e24e2ddcd9eed652df3e610b1dbfe2b77327c570ede",
+      "payload_sha256": "35b4a000ce7ace3de0ba338ba798f8600390a06fc575c16dc2f46e0540091d97",
       "target_size": 53864
     },
     {
@@ -5400,9 +5400,9 @@
       "kind": "delta",
       "payload": "0539.dqdelta",
       "source_sha256": "83e91e737946d99b83d419ace0fcce298362e5b64fec698097b4f9998a3d14b7",
-      "target_sha256": "b9e924adf511a4e85cd9e605934c0a08979e7010ee3c44d0f0942c8b80536414",
-      "payload_sha256": "25ad0fb72dc34714f0076b2ba3faa62d1b5a44d5024e47ec35884cc1e6657e78",
-      "target_size": 75264
+      "target_sha256": "ca16475a14554a925090c02c8b5276679beea1856ed40057f8e1293fa091b5a0",
+      "payload_sha256": "bb923f3f33477c6cc327314fe4886d5406a74d67df521f92d71049f35676cce8",
+      "target_size": 75460
     },
     {
       "path": "romfs/script/b_060.pack",
@@ -5410,8 +5410,8 @@
       "kind": "delta",
       "payload": "0540.dqdelta",
       "source_sha256": "903f2179d4b89b20f9478fcb0e90622724d7396cc291b7caa5cb0866976dc555",
-      "target_sha256": "60be4cfd6482411cc2b96585fb0de2fcc3957c931e5a21bcbdee8db9db2a0f56",
-      "payload_sha256": "b69c229747a49c1270c466bebf3db780e1aaa30e2f5ae4f1afcaac4e797ca1e8",
+      "target_sha256": "8d3a22972b46c02f4886bbe1d897abac09b1cfb14e857e23b104916087404417",
+      "payload_sha256": "5e8b0509ed378d83f28044cffbd88ed4df00697fec344aa181b5ba959431bccc",
       "target_size": 100328
     },
     {
@@ -5420,8 +5420,8 @@
       "kind": "delta",
       "payload": "0541.dqdelta",
       "source_sha256": "83474dceb62626816119a26dd127aa84a569d8f77b62fa07bcb6570caac83aee",
-      "target_sha256": "ffd7fc6b1c70795eb4d5b4bce9645df83a74b0e1b24cb28a4093451d4fd9ea34",
-      "payload_sha256": "799d4b69dae7ba6dbfcbcc2ad326c68f28c3b243a674888373519d0b7f3cf5b8",
+      "target_sha256": "4f37096246362e7a53184f448d413611606706f943f38ff3c0c7c43068244b2d",
+      "payload_sha256": "6f24790f4a3f269cf6617217995e6553d637b9a97638e7d415d8e01ff93b93a9",
       "target_size": 82768
     },
     {
@@ -5430,8 +5430,8 @@
       "kind": "delta",
       "payload": "0542.dqdelta",
       "source_sha256": "0c0c5532ca3076ab33be0500a6b3ddce22f358a784372b0fa08c74832146c0b6",
-      "target_sha256": "f0533fb2e50acf271b9c672114a44a320f24ced63dc769f7c560dc7325d6b794",
-      "payload_sha256": "2bf84e1a0feb76fb70c5be1bd42018980e649203ea631088163dced5102a76fb",
+      "target_sha256": "724a26d7d58782a5419707ed271e2701543fc577a47aee8a96a738e4562bd7a8",
+      "payload_sha256": "c33358752385da8b7787db7b9fd6febf45c50e1bbb3e174b933d6ead56551bdb",
       "target_size": 40996
     },
     {
@@ -5440,8 +5440,8 @@
       "kind": "delta",
       "payload": "0543.dqdelta",
       "source_sha256": "ab57a38b217e6021b8e2b00b28bf6879e19449f3ec539591b5888dcf3bcb72be",
-      "target_sha256": "4f591a58072b26b08dc07aeb70a1df7adb636f766bd8cfa74ae0691426a61856",
-      "payload_sha256": "f688e241a5cad5c6a98790fa32d64308cd8ee66300ff065017b5e4e0fbd034a7",
+      "target_sha256": "267a20e0bbb5a1cd288d19b186ba7874468ade0be92b7691fb194d07883cb1e4",
+      "payload_sha256": "62502fb5d590abb5b840d35227ec70050263bf17c828dca1714ae72c87017fc2",
       "target_size": 49868
     },
     {
@@ -5450,8 +5450,8 @@
       "kind": "delta",
       "payload": "0544.dqdelta",
       "source_sha256": "95c5503cc16fcee4e4c25396a245a62097bfef95ddfbd40534e1d8ba843ea9cf",
-      "target_sha256": "573be01f11c7e4dd33d29025ff3f50c9d9779344613845766b6a491546ef68b4",
-      "payload_sha256": "c880f72fee0039c5e00b10c8fa0ce6887b03887440a1ddd23164e2043cb8a951",
+      "target_sha256": "3a7ea07d9d812b557ec566a042f7e2ba5ba567dae1fef5030429b647f3eaeb45",
+      "payload_sha256": "58514c9fba65cc227cbbeb3f431bf17d1014fc3c2f37d0197510879eb450f490",
       "target_size": 83896
     },
     {
@@ -5460,8 +5460,8 @@
       "kind": "delta",
       "payload": "0545.dqdelta",
       "source_sha256": "9b0de0cd2a224377e83e2278ce6a2d0045f6b63381884b13e13ca7043b37bf69",
-      "target_sha256": "e079c1d4555706b62ae40026c1e49c7a821e0709184917951ac1773797871fb9",
-      "payload_sha256": "17614a6afa6a64e883fe300578c54a4b1ba8868d5abdaaa10369e8f24f15d33d",
+      "target_sha256": "86c246e37d382c352556bcc29f98defcfb83de74e21e8c737ba156f44080da89",
+      "payload_sha256": "b18bd814c3325646a2b886e9a653e7b604023cce89e927af0252586cd7c826f5",
       "target_size": 25080
     },
     {
@@ -5470,8 +5470,8 @@
       "kind": "delta",
       "payload": "0546.dqdelta",
       "source_sha256": "a22df906b9a41138dd8be1e1f657d9088addafca9a5787f11fd41b16f711d4c6",
-      "target_sha256": "64d4c33effcc7e9be1b25276c7b15ad290a88011022af299cafde7eddabe533a",
-      "payload_sha256": "fae481385642c6dad454484886caa22e779b0c1a3936cc0da7dfa3a655d2b492",
+      "target_sha256": "6b073adffab3869e7a2a142be199b81c54ffa025fd36dce179845fd072a86046",
+      "payload_sha256": "6efb51f8bc6afceae5a3d8229c142b550e2d54ba223166b9a29bde6fbf587dd1",
       "target_size": 34504
     },
     {
@@ -5480,9 +5480,9 @@
       "kind": "delta",
       "payload": "0547.dqdelta",
       "source_sha256": "26eba269a84cea37402525775a620563c3c615b7c0ff3747fe084298a6efc3cb",
-      "target_sha256": "fe22190523169abe4de1488a3f486e8557cc4d1d22ef8fbfc0ce595946adabbf",
-      "payload_sha256": "fdd75d432f36db35c4c9f08565f3581727da1f0d5fb6822d6ee2494e9a2909c6",
-      "target_size": 160676
+      "target_sha256": "f94b293851b13ce297aabefa8b282224d42ec8a48122ee52cfa8d30566d7c7e3",
+      "payload_sha256": "5db29e7f61eccce0e73e689f96c8bb4687da48270defb42d5d2d325a32339210",
+      "target_size": 160736
     },
     {
       "path": "romfs/script/b_170.pack",
@@ -5490,8 +5490,8 @@
       "kind": "delta",
       "payload": "0548.dqdelta",
       "source_sha256": "36c9a4d9f146ff0b1b756572dd5a1f2414eed455d06da38d62b08084d16c3145",
-      "target_sha256": "f4f707a2921336c6065e7e1b8dc4a050560504178a8279ebaec451510340dbca",
-      "payload_sha256": "c49c5015fc604aaa48ae0f774bf604f690d6fcb449e3ccfa7111da510321a968",
+      "target_sha256": "a170c47432e46e9a97502b05beb4e9ab97f8001ffb5dde3cf54391dd93639842",
+      "payload_sha256": "9b18364b82d20998e444d3f4b2d583a6b3db9b32124334ad2b3f501e37ad9bea",
       "target_size": 76432
     },
     {
@@ -5500,8 +5500,8 @@
       "kind": "delta",
       "payload": "0549.dqdelta",
       "source_sha256": "20d92fcf3fdf45f610048ade3f1ede867325da48f35d1cf388d923ca906b8e74",
-      "target_sha256": "f1d1627073d40f3d0cf4562ae50de4fd73a47339ca0b8f3dc337322ed85d3bd4",
-      "payload_sha256": "b39de24a3ab223460c65f11e469ef700ac908e0e9e2386cd3cbe1b42dd8a8f7c",
+      "target_sha256": "a6114adc9abf7e2bd689b28d5bdf086ed0dc796c736b51896508f7c18b5a7ab4",
+      "payload_sha256": "28bb3d8d071b117264d7bd923e38784ee9210a070550c61c43aa8da6dce97572",
       "target_size": 38264
     },
     {
@@ -5510,8 +5510,8 @@
       "kind": "delta",
       "payload": "0550.dqdelta",
       "source_sha256": "94b20be746d751f6ac7af2f9f39a1a163514e7755dd386891baafb578a5166b7",
-      "target_sha256": "865cb52bcb55bcc7fd53bdff65d76d94dfdb566ed3a8dc33fa8f15131c397b30",
-      "payload_sha256": "573a8bea63d9282e118e62c3333581edccc0bf932c0c2d303ae163c799a55e85",
+      "target_sha256": "4002aa922a3ef0c13db537840f48746584b5a7444f4a679c54d4390c573650e1",
+      "payload_sha256": "8f0dc72f68532932ce2e4ddc810ffdcfd764696f998971010cc1a5de0427905d",
       "target_size": 50408
     },
     {
@@ -5520,9 +5520,9 @@
       "kind": "delta",
       "payload": "0551.dqdelta",
       "source_sha256": "00459a64b0f3b2f138b23dfdafbe0439833d364630e333f865989614f3ececc5",
-      "target_sha256": "39b104acdc6e883ff25437b053e468f9c69e535228b409dce5eef83a540d2c2b",
-      "payload_sha256": "895feb2b014ecc8b151685a677f088afeb19005c3fe5c9790f03320fee23248e",
-      "target_size": 31508
+      "target_sha256": "f7bf16dbfba6b71d68f6546a86f441615f4e0331f658d375de32655980d68743",
+      "payload_sha256": "9e7cc207eb8826dab89e209a96675157c03001a2a82c626013a0e2f6791b83b5",
+      "target_size": 31568
     },
     {
       "path": "romfs/script/d002c.pack",
@@ -5530,9 +5530,9 @@
       "kind": "delta",
       "payload": "0552.dqdelta",
       "source_sha256": "004c2c7fce630af795c73da469f791f93c4894b2ce9e7a023b9d0ea14341004d",
-      "target_sha256": "19dc2b3a2b13df689be2e8bb123519129735e8c8822b2f99d1395c10657da0c2",
-      "payload_sha256": "88c852e2c2e1ed784cbe057df575eaf9261ec530caaa790107576da4836a3df5",
-      "target_size": 16628
+      "target_sha256": "6cdce10b8db95a9086b39fc165daf6b9890b174586a1143266535e03caa0259c",
+      "payload_sha256": "8b70d4b2115a93bce270cc2fba9f29cf9255795d3f0975a9ad395733486ba906",
+      "target_size": 16656
     },
     {
       "path": "romfs/script/d008c.pack",
@@ -5550,8 +5550,8 @@
       "kind": "delta",
       "payload": "0554.dqdelta",
       "source_sha256": "31dede29dce74bcc542d3c950f1ea1402a81e6dfef6dd643340aa4ead130648b",
-      "target_sha256": "95ba911c440c21935d401c0640f7aa08b7aa5d82791f4155ee1af40ea602d0fb",
-      "payload_sha256": "fd1547a31a1542d41e76f4de448a8a106c653c9e014b81064f32198de250bdea",
+      "target_sha256": "8e4061e23b99677f5bb678dbf27493b027ba99ec8e281b32bbaff63fdf1d83ad",
+      "payload_sha256": "42a445540ac55b6f34624cd4fc7c3cbf5d1a37e5bc5123c8f4761a6dbd8a8530",
       "target_size": 22960
     },
     {
@@ -5560,8 +5560,8 @@
       "kind": "delta",
       "payload": "0555.dqdelta",
       "source_sha256": "9bfb7d3cb3b809467ef2bed0644d577539dcafad3927a099009dbd6ba73ac77c",
-      "target_sha256": "c8b30ac580f49ec470ca6fcf2cbf80f807d93fceb3b2b1e061b5cd123a39e2a3",
-      "payload_sha256": "80cbc80376874c552b8e8d2082f9d964493a1a922594be3c2706e525ba068b41",
+      "target_sha256": "4bc3c1fce75bc6124f0ff3493bd1f15a71dc97420f8b336a2c4869891b090ce5",
+      "payload_sha256": "6d855b6b6e887aa0404464e5fdf4e510fd89e9c0ffe38d1d23e276a3e6b75ea1",
       "target_size": 21716
     },
     {
@@ -5620,8 +5620,8 @@
       "kind": "delta",
       "payload": "0561.dqdelta",
       "source_sha256": "0e94472c8204934f9848f0b97f3123bd8375c0c64ef3d3f8c58603deeb4b3ab4",
-      "target_sha256": "5900ac5f3a24e4404ab7c70c956640a362629d46a08675a4e7cd64f190149180",
-      "payload_sha256": "1aefc60369df747773ac6c0289c967ced03b0cfe280fe641a2878d15a90512b1",
+      "target_sha256": "fb7ef059f10184b3bb952fe736b96bf6269146e1448fa0767186ca7736ca7424",
+      "payload_sha256": "b7fb990ee1e5f3665d128f44357b4f8ac87a8fdd70c23f335dc94e9e94a80b30",
       "target_size": 7992
     },
     {
@@ -5640,9 +5640,9 @@
       "kind": "delta",
       "payload": "0563.dqdelta",
       "source_sha256": "085f11a517e52aec096980267e4a2fb505bbd0fed14312aa02752137bc34d0cf",
-      "target_sha256": "9ab5e79c2f1d9010b235487899ecb35c2225430a5bf7e579626c6babb7351036",
-      "payload_sha256": "40a3dd3517ce3587263f3d1be12894906314b619194e84136b210b4e9d5465a0",
-      "target_size": 7664
+      "target_sha256": "cb953fc116d8d23575420a41c403ee300c9da27ce272e3ce5508b37b1b2eb536",
+      "payload_sha256": "4a0c7d0d3579c9580e91e25daa89a950f93a2b42dc8a219f29ed76a1aba584c7",
+      "target_size": 7704
     },
     {
       "path": "romfs/syscmn.pack",
@@ -12563,6 +12563,16 @@
       "target_sha256": "fed2748431156aa7296b87f620126cfcdc3b970b84cff77b8414d071bcc07410",
       "target_size": 356392,
       "payload_sha256": "e7229ca1bdfd6d308cb55a5f02adb7b7e1230e138613829f0cfdf28cd7ae55f8"
+    },
+    {
+      "path": "exheader.bin",
+      "source": "exheader.bin",
+      "kind": "delta",
+      "payload": "exheader.dqdelta",
+      "source_sha256": "29fcfa7cb27fd3eb116b5f47cfa0e7a055c00f07e8d953fa01dc72ddf26d158d",
+      "target_sha256": "bc655b5d258af33efe2cc2f4c68499449e3c629cef4b1d8dd6272c6450e4f2e5",
+      "payload_sha256": "a7f3d5eb29a6b9163ed9c32e4fc051c0a43773d3ac15e6f14ae52afa1155bb3e",
+      "target_size": 1024
     }
   ]
 }

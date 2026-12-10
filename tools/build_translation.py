@@ -12,8 +12,8 @@ from delta import apply, sha
 from make_release import normalize
 
 ROOT = Path(sys._MEIPASS) if getattr(sys, 'frozen', False) else Path(__file__).resolve().parents[1]
-RELEASE_MANIFEST_SHA='4741611e17ddd792d394ca61183a19afc4f67519836f22e687f9f1ffd758e4f7'
-RELEASE_TARGETS=1256
+RELEASE_MANIFEST_SHA='549c6455ccc9f9c8bf3d82a0949566228b0a6fa9a2f783fa452663f05cfd1d89'
+RELEASE_TARGETS=1257
 CTR_URL = 'https://github.com/3DSGuy/Project_CTR/releases/download/ctrtool-v1.3.0/ctrtool-v1.3.0-win_x64.zip'
 CTR_SHA = '8031dff3be72d0adb250fae1f969f27627e12a89ebc6dd074a15a75f87ddc949'
 
@@ -57,9 +57,9 @@ def build(args, notify=None, cancel=None, work_root=None):
         partitions(args.rom)
     notify('Checking translation package...', 0)
     raw_manifest=(args.release/'manifest.json').read_bytes()
-    if hashlib.sha256(raw_manifest).hexdigest()!=RELEASE_MANIFEST_SHA:raise ValueError('Version1.0 manifest checksum mismatch')
+    if hashlib.sha256(raw_manifest).hexdigest()!=RELEASE_MANIFEST_SHA:raise ValueError('Version1.0.1 manifest checksum mismatch')
     manifest = json.loads(raw_manifest.decode('utf8'))
-    if manifest.get('version')!='1.0' or len(manifest.get('files',[]))!=RELEASE_TARGETS:raise ValueError('Unsupported1.0 patch package')
+    if manifest.get('version')!='1.0.1' or len(manifest.get('files',[]))!=RELEASE_TARGETS:raise ValueError('Unsupported1.0.1 patch package')
     if manifest.get('format') != 'dqxi-translation-deltas-v1' or manifest.get('title_id') != '0004000000199200':
         raise ValueError('Unsupported release')
     if args.output.exists():
@@ -80,6 +80,9 @@ def build(args, notify=None, cancel=None, work_root=None):
         if args.rom.suffix.lower()=='.cia':
             from cia_container import extract_game
             tool_input=extract_game(args.rom,extracted/'source-game.cxi')
+        from game_exheader import read_exheader
+        with (extracted/'exheader.bin').open('xb') as stream:
+            stream.write(read_exheader(tool_input))
         with (extracted/'extractor.log').open('wb') as log:
             process = subprocess.Popen([str(tool.resolve()), '-p', '-n', '0',
                         '--romfsdir='+str(extracted/'romfs'), '--exefsdir='+str(extracted/'exefs'),
@@ -148,7 +151,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     source = parser.add_mutually_exclusive_group(required=True)
     source.add_argument('--rom', type=Path, help='Decrypted .3ds/.cci/.cia/.cxi/.app file')
-    source.add_argument('--extracted', type=Path, help='Folder containing romfs/ and exefs/code.bin')
+    source.add_argument('--extracted', type=Path, help='Folder containing original romfs/, exefs/code.bin, and exheader.bin (1024 bytes)' )
     parser.add_argument('--ctrtool', type=Path)
     parser.add_argument('--output-format', choices=['mod', 'rom', 'cia'], default='mod')
     parser.add_argument('--rebuild-tool', type=Path, help='Optional local 3dstool executable for ROM output')

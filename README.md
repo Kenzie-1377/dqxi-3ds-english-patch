@@ -1,4 +1,4 @@
-# DQXI 3DS English Patch — v1.0
+# DQXI 3DS English Patch — v1.0.1
 
 ![DQXI 3DS English Translation — Version 1.0](docs/images/release-1.0-banner.png)
 
@@ -21,7 +21,16 @@ are especially important to report.
 
 ### Download availability
 
-**Version 1.0 is available from the [release page](https://github.com/Kenzie-1377/dqxi-3ds-english-patch/releases/tag/1.0).**
+**Version 1.0.1 is available from the [release page](https://github.com/Kenzie-1377/dqxi-3ds-english-patch/releases/tag/1.0.1).**
+
+1.0.1 includes the Luma hardware boot workaround and repairs internal dialogue
+branch labels that could block Yes/No choices and quest progression, including
+Cobblestone. Both builders include these fixes automatically; the older test
+packages are no longer needed with a fresh 1.0.1 build.
+
+**Known issue:** the separately reported 3D **Info** menu freeze on New 3DS is
+still under investigation ([issue #7](https://github.com/Kenzie-1377/dqxi-3ds-english-patch/issues/7)).
+The unconfirmed Info font diagnostic is not included in this release.
 Download the Windows builder or Linux command-line package and the matching
 checksums. Both support decrypted cartridge and CIA input.
 
@@ -38,7 +47,7 @@ See [current status](docs/completion-status.md) and
 
 ## Screenshots
 
-Actual gameplay captured in Azahar from the current tested build.
+Actual gameplay captured in Azahar from version 1.0; artwork and visible text are unchanged in 1.0.1.
 
 ![3D party conversation with Jade at the Snaerfelt campsite](docs/images/conversation-3d.png)
 
@@ -82,7 +91,7 @@ and verify its checksum; do not disable security software.
 
 ## Linux builder
 
-Extract `DQXI-English-Translation-Builder-Linux-1.0.tar.gz`, open a terminal in
+Extract `DQXI-English-Translation-Builder-Linux-1.0.1.tar.gz`, open a terminal in
 its folder, and run one of these commands with your own decrypted game:
 
 ```sh
@@ -91,7 +100,7 @@ its folder, and run one of these commands with your own decrypted game:
 ```
 
 Use `--output-format mod` for mod folders. See the [Linux guide](docs/linux.md)
-for requirements and local-tool options. Linux CI passed the 44 automated tests,
+for requirements and local-tool options. Linux CI runs the 47 automated tests,
 CLI startup, and execution checks for both pinned native tools. A full Linux game
 rebuild and real-console CIA installation remain unverified.
 
@@ -109,10 +118,25 @@ complete newly generated output rather than combining it with older patches.
 
 ```text
 load/mods/0004000000199200/
+  exheader.bin
   romfs/
   exefs/
     code.ips
 ```
+
+For **Luma3DS**, enable game patching and copy the generated files as:
+
+```text
+sd:/luma/titles/0004000000199200/
+  exheader.bin
+  code.ips           (from generated exefs/code.ips)
+  romfs/
+```
+
+Keep `exheader.bin` with `code.ips`: it prevents Luma LayeredFS from
+overwriting translation code. Replace old overrides with the complete new
+output after backing them up; do not layer the experimental packages over 1.0.1.
+Existing 1.0 users should rebuild from their original decrypted game.
 
 Do not copy the repository or `release/` directory into the mod folder.
 Restart the emulator and load a normal in-game save rather than a save state.

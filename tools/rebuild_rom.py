@@ -161,7 +161,8 @@ def rebuild(rom, extracted, mod, notify, cancel, tool=None):
     code = extracted/'exefs/code.bin'
     patched_code = apply_ips(code.read_bytes(), (mod/'exefs/code.ips').read_bytes())
     code.write_bytes(patched_code)
-    exheader = bytearray((folder/'exheader.bin').read_bytes())
+    from game_exheader import merge_override
+    exheader = merge_override((folder/'exheader.bin').read_bytes(), (mod/'exheader.bin').read_bytes())
     exheader[0x0d] &= ~1  # ExeFS .code is stored uncompressed in the new image.
     (folder/'exheader.bin').write_bytes(exheader)
     # CTRTool and 3dstool use different filenames for these same ExeFS entries.
